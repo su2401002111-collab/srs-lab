@@ -1,0 +1,64 @@
+[DOCUMENT]
+TITLE: Lab 2 - Problem Statement and Vision
+
+[TEXT]
+STATEMENT: >>>
+Project: University Canteen Queue and Order Confusion
+======================================================
+
+GitHub username: su2401002111-collab
+
+Problem statement
+-----------------
+
+At break time, many students reach the university canteen together. The
+queue becomes very long, and students wait most of their break just to
+place and collect food. Orders are called out by voice, so students
+often miss their turn, take the wrong food, or argue at the counter.
+Canteen staff also get confused because many people speak at the same
+time. Some students leave without eating, and some reach their next
+class late. This problem affects students, teachers, and canteen staff
+every day during short breaks.
+
+Vision
+------
+
+We want break time in the canteen to be calm and fair for everyone.
+Students should know where they stand, when their food will be ready,
+and how long they still have to wait. Canteen staff should see clear
+orders one by one instead of hearing many voices at the same time.
+Success means a student can buy food, eat it, and reach the next class
+on time without stress. Teachers also get their food in the short break
+between lectures. The canteen keeps its good name because fewer people
+complain about waiting and wrong orders.
+
+Objectives
+----------
+
+1. Reduce the average waiting time at the canteen counter from about
+   20 minutes to 8 minutes or less during break time, measured over
+   two normal teaching weeks.
+2. Reduce wrong or missed orders from about 15 per day to 3 or fewer
+   per day, counted by canteen staff at the counter.
+3. Increase the number of students served in one 30 minute break from
+   about 120 to at least 180, without adding more counter staff.
+
+Scope
+-----
+
+In scope:
+
+- Students and teachers buying food at the university canteen.
+- Placing an order, paying for it, and collecting the food.
+- The queue and waiting time during break hours.
+- Canteen staff receiving and completing orders in order.
+- Daily order counts and waiting time records for the manager.
+
+Out of scope:
+
+- Cooking recipes and food quality inside the kitchen.
+- Food delivery outside the university.
+- Canteens of other universities.
+- Hostel mess food and its monthly charges.
+- Buying raw material from suppliers.
+<<<

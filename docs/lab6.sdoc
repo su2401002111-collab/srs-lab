@@ -1,0 +1,232 @@
+[DOCUMENT]
+TITLE: Lab 6 - Mock Interview Record and Draft Needs
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: REQUIREMENT
+  FIELDS:
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: True
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STATUS
+    TYPE: String
+    REQUIRED: True
+  - TITLE: SOURCE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: True
+
+[TEXT]
+STATEMENT: >>>
+Project: University Canteen Queue and Order Confusion
+======================================================
+
+GitHub username: su2401002111-collab
+
+Mock interview record
+---------------------
+
+Note: This is a mock interview for practice. The student should
+replace it with the real mock interview done in class.
+
+- Interview ID: INT-01
+- Date: to be confirmed by the student
+- Participant role: Student who buys lunch from the canteen (STK-01)
+- Interviewer: student (su2401002111-collab)
+- Analyst: class fellow playing the analyst role
+- Scribe: class fellow playing the scribe role
+- Consent noted: Yes. The purpose was explained, taking part was
+  voluntary, and recording permission was asked before starting.
+
+Raw notes:
+
+- Participant gets a 30 minute break at 12:30.
+- Queue is longest in the first 10 minutes of the break.
+- Orders are shouted at the counter, names are called by voice.
+- Participant twice took the wrong food because another student had
+  the same name.
+- Participant sometimes skips lunch and eats after classes.
+- Cash payment is slow because change is not always available.
+- Participant wants to know the waiting time before joining the queue.
+
+Verbatim needs (participant's exact words):
+
+- "I just want to know how long I will wait before I stand in line."
+- "Call my number, not my name, because many students have my name."
+- "If my food is ready, tell me clearly so I do not miss it."
+- "I should not lose my place if I go to wash my hands."
+- "Paying cash takes time because they search for change."
+<<<
+
+[REQUIREMENT]
+UID: NEED-01
+TITLE: Show waiting time before joining the queue
+STATUS: Draft
+SOURCE: INT-01, student participant
+STATEMENT: >>>
+The student needs to see the expected waiting time before joining the
+canteen queue.
+<<<
+
+[REQUIREMENT]
+UID: NEED-02
+TITLE: Give a queue number for every order
+STATUS: Draft
+SOURCE: INT-01, student participant
+STATEMENT: >>>
+Every order needs a clear queue number so students know their turn.
+<<<
+
+[REQUIREMENT]
+UID: NEED-03
+TITLE: Call orders by number, not by name
+STATUS: Draft
+SOURCE: INT-01, student participant
+STATEMENT: >>>
+Ready orders need to be called by queue number because many students
+share the same name.
+<<<
+
+[REQUIREMENT]
+UID: NEED-04
+TITLE: Clear food ready message
+STATUS: Draft
+SOURCE: INT-01, student participant
+STATEMENT: >>>
+The student needs a clear message when the food is ready so the order
+is not missed.
+<<<
+
+[REQUIREMENT]
+UID: NEED-05
+TITLE: Keep queue place for a short time
+STATUS: Draft
+SOURCE: INT-01, student participant
+STATEMENT: >>>
+A student should not lose the queue place for a short absence, for
+example washing hands.
+<<<
+
+[REQUIREMENT]
+UID: NEED-06
+TITLE: Faster payment without cash change problem
+STATUS: Draft
+SOURCE: INT-01, student participant; STK-05 cashier
+STATEMENT: >>>
+Payment needs to be fast and should not stop because change is not
+available.
+<<<
+
+[REQUIREMENT]
+UID: NEED-07
+TITLE: Orders received in queue order by counter staff
+STATUS: Draft
+SOURCE: STK-03, counter staff concern in Lab 3
+STATEMENT: >>>
+Counter staff need to receive orders one by one in queue order, not
+many voices at the same time.
+<<<
+
+[REQUIREMENT]
+UID: NEED-08
+TITLE: No duplicate orders to the kitchen
+STATUS: Draft
+SOURCE: STK-04, kitchen staff concern in Lab 3
+STATEMENT: >>>
+The kitchen needs each order only once so food is not prepared twice
+and wasted.
+<<<
+
+[REQUIREMENT]
+UID: NEED-09
+TITLE: Daily waiting time report for the manager
+STATUS: Draft
+SOURCE: STK-02, canteen manager concern in Lab 3
+STATEMENT: >>>
+The canteen manager needs a daily report of waiting time and number
+of orders served.
+<<<
+
+[REQUIREMENT]
+UID: NEED-10
+TITLE: Correct daily payment record
+STATUS: Draft
+SOURCE: STK-05, cashier; STK-08, accounts office
+STATEMENT: >>>
+Every payment needs a record so the daily total matches the money
+collected.
+<<<
+
+[REQUIREMENT]
+UID: NEED-11
+TITLE: Menu and prices kept up to date
+STATUS: Draft
+SOURCE: STK-02, canteen manager
+STATEMENT: >>>
+The manager needs to update menu items and prices when they change.
+<<<
+
+[REQUIREMENT]
+UID: NEED-12
+TITLE: Short waiting for teachers between lectures
+STATUS: Draft
+SOURCE: STK-07, teachers concern in Lab 3
+STATEMENT: >>>
+Teachers need to get food within their short break between lectures.
+<<<
+
+[REQUIREMENT]
+UID: NEED-13
+TITLE: Fair order for all students
+STATUS: Draft
+SOURCE: INT-01, student participant; Lab 5 questionnaire
+STATEMENT: >>>
+Orders need to be served in the order they were placed, with no
+jumping ahead.
+<<<
+
+[REQUIREMENT]
+UID: NEED-14
+TITLE: Simple settings for IT support
+STATUS: Draft
+SOURCE: STK-09, IT support concern in Lab 3
+STATEMENT: >>>
+IT support needs simple settings that can be fixed quickly if
+something stops at break time.
+<<<
+
+[REQUIREMENT]
+UID: NEED-15
+TITLE: Monthly summary for university administration
+STATUS: Draft
+SOURCE: STK-06, university administration
+STATEMENT: >>>
+The administration needs a monthly summary of orders, waiting time,
+and complaints.
+<<<
+
+[TEXT]
+STATEMENT: >>>
+Conflict flags
+--------------
+
+1. Fair queue versus teacher priority: Students (STK-01) want strict
+   first come, first served order (NEED-13). Teachers (STK-07) want
+   faster service because their break is very short (NEED-12). Both
+   sides cannot be fully satisfied at the same time.
+
+2. Fast payment versus correct records: Students and the cashier
+   (STK-01, STK-05) want payment to be very fast (NEED-06). The
+   accounts office (STK-08) wants a complete record of every rupee
+   (NEED-10), which can slow payment down.
+
+3. More orders served versus kitchen capacity: The manager (STK-02)
+   wants more students served in one break (Lab 2 objective 3).
+   Kitchen staff (STK-04) say they can only prepare a limited number
+   of orders in 30 minutes without quality falling.
+<<<

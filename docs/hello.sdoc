@@ -1,0 +1,9 @@
+[DOCUMENT]
+TITLE: Hello SRS
+
+[REQUIREMENT]
+UID: REQ-001
+TITLE: Hello requirement
+STATEMENT: >>>
+The system shall display a hello message to the user.
+<<<

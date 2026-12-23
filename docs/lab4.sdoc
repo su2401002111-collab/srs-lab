@@ -1,0 +1,65 @@
+[DOCUMENT]
+TITLE: Lab 4 - Context Diagram and Scope
+
+[TEXT]
+STATEMENT: >>>
+Project: University Canteen Queue and Order Confusion
+======================================================
+
+GitHub username: su2401002111-collab
+
+Context diagram
+---------------
+
+The diagram below shows the system boundary. The rectangle in the
+middle is the canteen ordering system. People outside it are actors,
+and the other rectangles are external systems. Every arrow is labelled
+with the data that flows, and the arrow direction shows who sends the
+data. Actor numbers (STK-01 to STK-09) come from the stakeholder
+register in Lab 3. STK-08, STK-10, STK-11 and STK-12 do not use the
+system directly, so they are not drawn.
+
+.. image:: _assets/context.svg
+   :alt: Context diagram of the canteen ordering system
+
+The diagram source is in ``docs/context.puml`` and the picture is in
+``docs/_assets/context.svg``.
+
+Scope
+-----
+
+In scope:
+
+- Students (STK-01) and teachers (STK-07) placing food orders.
+- Queue numbers, waiting time, and food ready messages.
+- Counter staff (STK-03), kitchen staff (STK-04), and cashier
+  (STK-05) receiving and completing orders in order.
+- Menu, prices, and daily reports for the canteen manager (STK-02).
+- Payment through the external payment service and student checking
+  through the university student record.
+
+Out of scope:
+
+- Cooking recipes and kitchen food quality.
+- Food delivery outside the university.
+- Supplier ordering and raw material stock (STK-10).
+- Hostel mess food and monthly charges.
+- Cleaning schedules (STK-11) and parent communication (STK-12).
+
+Assumptions
+-----------
+
+- Students have a university student ID.
+- The canteen has internet during opening hours.
+- Break timings stay the same during the teaching term.
+- Menu items and prices are decided by the canteen manager.
+
+Constraints
+-----------
+
+- No extra counter staff can be hired.
+- The change must follow university and accounts office rules
+  (STK-06 and STK-08).
+- The canteen counter has very little space for new equipment.
+- Work must not disturb canteen service during break hours.
+<<<

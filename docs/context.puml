@@ -1,0 +1,63 @@
+@startuml
+title Lab 4 - Context Diagram: University Canteen Ordering
+
+' System under study (one rectangle)
+rectangle "Canteen Ordering\nSystem" as System
+
+' People (actors) - cross-referenced to Lab 3 stakeholder UIDs
+actor "Student\n(STK-01)" as Student
+actor "Teacher\n(STK-07)" as Teacher
+actor "Canteen Manager\n(STK-02)" as Manager
+actor "Counter Staff\n(STK-03)" as Counter
+actor "Kitchen Staff\n(STK-04)" as Kitchen
+actor "Cashier\n(STK-05)" as Cashier
+actor "University Admin\n(STK-06)" as Admin
+actor "IT Support\n(STK-09)" as IT
+
+' External systems
+rectangle "Payment Service" as Payment
+rectangle "University Student\nRecord" as Records
+rectangle "SMS / Notification\nService" as Notify
+
+' Data flows, every arrow labelled
+Student --> System : order details and student ID
+System --> Student : queue number and waiting time
+Teacher --> System : order details
+System --> Teacher : ready notification
+System --> Counter : new order in queue order
+Counter --> System : order accepted / handed over
+System --> Kitchen : food items to prepare
+Kitchen --> System : food ready status
+System --> Cashier : bill amount to collect
+Cashier --> System : payment received confirmation
+Manager --> System : menu, prices and opening hours
+System --> Manager : daily orders and waiting time report
+Admin --> System : canteen rules and break timings
+System --> Admin : monthly summary report
+IT --> System : user accounts and settings
+System --> Payment : payment request with amount
+Payment --> System : payment success / failure
+System --> Records : verify student ID
+Records --> System : student name and department
+System --> Notify : ready message for student
+Notify --> Student : food ready message
+
+' Layout hints so actors stack vertically
+Student -[hidden]down- Teacher
+Teacher -[hidden]down- Manager
+Manager -[hidden]down- Counter
+Counter -[hidden]down- Kitchen
+Kitchen -[hidden]down- Cashier
+Cashier -[hidden]down- Admin
+Admin -[hidden]down- IT
+Payment -[hidden]down- Records
+Records -[hidden]down- Notify
+
+note right of System
+  Actors STK-01 to STK-09 are defined
+  in Lab 3 (docs/lab3.sdoc).
+  STK-08, STK-10, STK-11 and STK-12 do not
+  use the system directly, so they are
+  not drawn here.
+end note
+@enduml

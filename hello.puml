@@ -1,0 +1,6 @@
+@startuml
+title Hello SRS Lab
+actor User
+rectangle System
+User --> System : uses
+@enduml

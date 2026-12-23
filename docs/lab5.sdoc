@@ -1,0 +1,93 @@
+[DOCUMENT]
+TITLE: Lab 5 - Interview Guide and Questionnaire
+
+[TEXT]
+STATEMENT: >>>
+Project: University Canteen Queue and Order Confusion
+======================================================
+
+GitHub username: su2401002111-collab
+
+Interview guide
+---------------
+
+Consent: This interview is for a university SRS lab about the canteen
+queue problem. Taking part is voluntary, you may stop at any time, and
+your name will not be written in the report. May I record this
+interview for my notes?
+
+Warm-up:
+
+1. How often do you buy food from the university canteen?
+2. At what time do you usually go to the canteen?
+
+Current process:
+
+3. Please walk me through what you do from entering the canteen to
+   getting your food.
+4. How do you tell the counter staff what you want to eat?
+5. How do you know when your food is ready?
+
+Pain points:
+
+6. Tell me about the last time you had a bad experience in the canteen
+   queue.
+7. What part of buying food takes the longest time for you?
+8. What happens when two students say their order at the same time?
+
+Constraints:
+
+9. How much time do you normally have in your break?
+10. What do you do when the queue is too long?
+
+Wrap-up:
+
+11. If you could change one thing about buying food in the canteen,
+    what would it be?
+12. Is there anything about the canteen queue that I did not ask about?
+
+Questionnaire
+-------------
+
+Consent: This questionnaire is for a university SRS lab about the
+canteen queue problem. Taking part is voluntary, you may skip any
+question, and your name will not be written in the report. By filling
+this form you agree that your answers may be used in the lab report.
+Recording is not used in this questionnaire.
+
+For questions 1 to 6, choose one answer: 1 = strongly disagree,
+2 = disagree, 3 = neutral, 4 = agree, 5 = strongly agree.
+
+1. I usually get my food within my break time. (scale 1-5)
+2. The queue in the canteen moves in a fair order. (scale 1-5)
+3. I can clearly hear when my order is ready. (scale 1-5)
+4. My order is usually correct when I collect it. (scale 1-5)
+5. I know how long I will have to wait before I join the queue.
+   (scale 1-5)
+6. I feel calm while waiting at the canteen counter. (scale 1-5)
+7. How many minutes do you normally wait in the canteen queue?
+   (open answer)
+8. What is the biggest problem you face in the canteen at break time?
+   (open answer)
+9. What one change would help you most in the canteen? (open answer)
+10. Any other comment about the canteen queue? (open answer)
+
+Pilot log
+---------
+
+Note: This is a pilot example. The student should confirm it with a
+real pilot person and correct the details before submission.
+
+- Pilot person: one class fellow who buys food from the canteen.
+- Date: to be confirmed by the student.
+- What confused them: In question 3 of the interview, "walk me
+  through" was not clear. In questionnaire question 2, the words "fair
+  order" were also not clear.
+- Corrections made: Question 3 now says "Please walk me through what
+  you do from entering the canteen to getting your food", with the
+  start and end points named. Questionnaire question 2 was kept short
+  and the scale answers were written at the top, so the person does
+  not have to remember them.
+- Result: After the corrections, the pilot person answered all
+  questions without asking for help.
+<<<

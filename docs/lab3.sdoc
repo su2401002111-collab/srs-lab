@@ -1,0 +1,260 @@
+[DOCUMENT]
+TITLE: Lab 3 - Stakeholder Register and Power/Interest Grid
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: STAKEHOLDER
+  FIELDS:
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: True
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: CATEGORY
+    TYPE: String
+    REQUIRED: True
+  - TITLE: INTEREST
+    TYPE: String
+    REQUIRED: True
+  - TITLE: INFLUENCE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: CONCERNS
+    TYPE: String
+    REQUIRED: True
+  - TITLE: ENGAGEMENT
+    TYPE: String
+    REQUIRED: True
+
+[TEXT]
+STATEMENT: >>>
+Project: University Canteen Queue and Order Confusion
+======================================================
+
+GitHub username: su2401002111-collab
+
+This register lists the people who are affected by the canteen queue
+problem and the people who have power over any change. Concerns are
+written in each stakeholder's own words.
+<<<
+
+[STAKEHOLDER]
+UID: STK-01
+TITLE: Students
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: >>>
+"My break is only 30 minutes and I spend most of it standing in the
+queue. Sometimes I go to class hungry."
+<<<
+ENGAGEMENT: >>>
+Ask students through the questionnaire in Lab 5 and test early ideas
+with a small student group.
+<<<
+
+[STAKEHOLDER]
+UID: STK-02
+TITLE: Canteen Manager
+CATEGORY: Sponsor / Operator
+INTEREST: High
+INFLUENCE: High
+CONCERNS: >>>
+"Students complain to me every day, but I cannot hire more staff. I need
+proof that any change will really reduce the queue."
+<<<
+ENGAGEMENT: >>>
+Meet the manager first, agree the goals with him, and show him waiting
+time and order reports every week.
+<<<
+
+[STAKEHOLDER]
+UID: STK-03
+TITLE: Counter Staff
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: >>>
+"Everyone shouts their order at the same time. If I miss one order, the
+student gets angry with me, not with the crowd."
+<<<
+ENGAGEMENT: >>>
+Interview counter staff about their daily work and let them try the new
+way of receiving orders before it starts.
+<<<
+
+[STAKEHOLDER]
+UID: STK-04
+TITLE: Kitchen Staff
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: >>>
+"Orders come to us in a rush and sometimes the same order comes twice.
+Then food is wasted."
+<<<
+ENGAGEMENT: >>>
+Talk to kitchen staff about order timing and check with them how many
+orders they can prepare in one break.
+<<<
+
+[STAKEHOLDER]
+UID: STK-05
+TITLE: Cashier
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: >>>
+"At break time I handle cash very fast. If the amount is wrong, at the
+end of the day the money does not match."
+<<<
+ENGAGEMENT: >>>
+Ask the cashier about payment problems and confirm daily totals with
+him during testing.
+<<<
+
+[STAKEHOLDER]
+UID: STK-06
+TITLE: University Administration
+CATEGORY: Sponsor / Regulator
+INTEREST: High
+INFLUENCE: High
+CONCERNS: >>>
+"We want students in class on time and no complaints reaching our
+office. Any change must follow university rules."
+<<<
+ENGAGEMENT: >>>
+Send the administration a short summary and take approval before any
+change starts in the canteen.
+<<<
+
+[STAKEHOLDER]
+UID: STK-07
+TITLE: Teachers
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: >>>
+"I have only a short break between lectures. I cannot stand in a long
+queue with students."
+<<<
+ENGAGEMENT: >>>
+Include a few teachers in the questionnaire and ask about their break
+timings.
+<<<
+
+[STAKEHOLDER]
+UID: STK-08
+TITLE: Finance / Accounts Office
+CATEGORY: Regulator
+INTEREST: Low
+INFLUENCE: High
+CONCERNS: >>>
+"Every rupee collected in the canteen must be recorded. We will not
+accept cash records that do not match."
+<<<
+ENGAGEMENT: >>>
+Share the payment record format with accounts and get their approval
+before use.
+<<<
+
+[STAKEHOLDER]
+UID: STK-09
+TITLE: IT Support
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: >>>
+"If something stops working at break time, everyone will call us. We
+need simple settings that we can fix quickly."
+<<<
+ENGAGEMENT: >>>
+Involve IT support early for accounts, settings, and what to do when
+the internet is down.
+<<<
+
+[STAKEHOLDER]
+UID: STK-10
+TITLE: Food Suppliers
+CATEGORY: Affected party
+INTEREST: Low
+INFLUENCE: Low
+CONCERNS: >>>
+"If the canteen sells more food, they will order more from us. We just
+need the order one day before."
+<<<
+ENGAGEMENT: >>>
+Inform suppliers only if daily food demand changes in a big way.
+<<<
+
+[STAKEHOLDER]
+UID: STK-11
+TITLE: Cleaning Staff
+CATEGORY: Affected party
+INTEREST: Low
+INFLUENCE: Low
+CONCERNS: >>>
+"When the queue is long, students eat standing everywhere and throw
+wrappers on the floor. Our work becomes double."
+<<<
+ENGAGEMENT: >>>
+Ask cleaning staff where students wait and eat, so waiting areas stay
+clean.
+<<<
+
+[STAKEHOLDER]
+UID: STK-12
+TITLE: Parents
+CATEGORY: Affected party
+INTEREST: Low
+INFLUENCE: Low
+CONCERNS: >>>
+"We send money for food, but our children tell us they often skip lunch
+because of the queue."
+<<<
+ENGAGEMENT: >>>
+No direct engagement. Parents hear about the change from students and
+the university.
+<<<
+
+[TEXT]
+STATEMENT: >>>
+Power / interest grid
+=====================
+
+High power, high interest (manage closely):
+
+- STK-02 Canteen Manager: he runs the canteen daily and can approve or
+  stop any change, so he must agree with every step.
+- STK-06 University Administration: it can allow or refuse the change
+  and cares about complaints and class timings.
+
+High power, low interest (keep satisfied):
+
+- STK-08 Finance / Accounts Office: it can reject the payment records,
+  but it does not care about the queue itself.
+
+Low power, high interest (keep informed):
+
+- STK-01 Students: they suffer the queue daily but cannot change
+  canteen rules themselves.
+- STK-03 Counter Staff: they face the crowd daily but follow the
+  manager's instructions.
+- STK-04 Kitchen Staff: their work changes with order flow, but they do
+  not decide canteen policy.
+- STK-07 Teachers: they need food quickly in short breaks but have no
+  say in canteen management.
+- STK-05 Cashier: he handles money in the rush and needs correct
+  amounts, but he does not decide canteen policy.
+- STK-09 IT Support: they will be called if anything breaks at break
+  time, but they do not decide canteen rules.
+
+Low power, low interest (monitor):
+
+- STK-10 Food Suppliers: only their order quantity may change.
+- STK-11 Cleaning Staff: their work becomes easier if queues shrink,
+  but they have no decision power.
+- STK-12 Parents: they hear about the problem from their children and
+  cannot act inside the university.
+<<<
